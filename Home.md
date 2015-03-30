@@ -25,3 +25,4 @@ Your can either "tail -f jepialert.log" or use a RESTful interface with an app-s
 
 I put my PI into a Toaster and connected the GPIO Pins to a 2 channel Relais for enabling electric sockets for any kind of visualization.
 
+see images [here](https://github.com/lr86/jepialert/wiki/Images)
