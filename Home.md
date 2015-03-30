@@ -16,8 +16,8 @@ run: `mvn clean install`
 
 run: `sudo java -jar jepialert-1.0-SNAPSHOT-full.jar > jepialert.log`
 
-PIN0 (low) --> Errors in any Test-Jobs
-PIN1 (low) --> One of the Test-Jobs is currently building (running)
+* PIN0 (low) --> Errors in any Test-Jobs
+* PIN1 (low) --> One of the Test-Jobs is currently building (running)
 
 Your can either "tail -f jepialert.log" or use a RESTful interface with an app-server like tomee, see https://github.com/lr86/jepialert-logviewer
 
