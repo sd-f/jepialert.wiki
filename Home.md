@@ -26,10 +26,11 @@ Your can either "tail -f jepialert.log" or use a RESTful interface with an app-s
 Jenkins host, user, password and jobs can be configured in conf/jepialert.properties (put conf folder in same directory as your jar file)
 
 Structure
+`
   /jepialert-XXX.jar
   /conf
   /conf/jepialert.properties
-
+`
 ## Usage/Ideas
 
 I put my PI into a Toaster and connected the GPIO Pins to a 2 channel Relais for enabling electric sockets for any kind of visualization.
